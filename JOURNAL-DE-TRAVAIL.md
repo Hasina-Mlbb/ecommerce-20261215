@@ -32,16 +32,16 @@
 
 Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `en cours`, `terminé`, `non fait`.
 
-| Étape | Tâche                                                             | Responsable principal | Aide apportée par                 | Statut | Commits (hash courts) |
-| ----- | ----------------------------------------------------------------- | --------------------- | --------------------------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004752             | etu004842: guide sur quoi copier. | fini   | Arborescence          |
-| 1     | Table `categorie`, menu issu de la base                           | EtU004842             |                                   | fini   | creation des tables   |
-| 2     | Table `produit`, liste des produits d'une catégorie               |                       |                                   |        |                       |
-| 3     | Fiche produit                                                     |                       |                                   |        |                       |
-| 4     | Backoffice : ajout et liste                                       |                       |                                   |        |                       |
-| 5     | Backoffice : modification                                         |                       |                                   |        |                       |
-| 6     | Backoffice : suppression, photos multiples                        |                       |                                   |        |                       |
-| 7     | CRUD catégorie, validations                                       |                       |                                   |        |                       |
+| Étape | Tâche                                                             | Responsable principal | Aide apportée par                 | Statut | Commits (hash courts)                    |
+| ----- | ----------------------------------------------------------------- | --------------------- | --------------------------------- | ------ | ---------------------------------------- |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004752             | etu004842: guide sur quoi copier. | fini   | Arborescence                             |
+| 1     | Table `categorie`, menu issu de la base                           | EtU004842             |                                   | fini   | creation des tables                      |
+| 2     | Table `produit`, liste des produits d'une catégorie               | Etu004842             |                                   | fini   | creation des tables                      |
+| 3     | Fiche produit                                                     |                       |                                   |        |                                          |
+| 4     | Backoffice : ajout et liste                                       | Etu004842             |                                   | fini   | creation de function tous_les_produits() |
+| 5     | Backoffice : modification                                         |                       |                                   |        |                                          |
+| 6     | Backoffice : suppression, photos multiples                        |                       |                                   |        |                                          |
+| 7     | CRUD catégorie, validations                                       |                       |                                   |        |                                          |
 
 ---
 
@@ -49,12 +49,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date                 | Début | Fin   | Auteur                          | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
-| -------------------- | ----- | ----- | ------------------------------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM                      | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
-| 15/12/2026           | 15:00 | 15:50 | Hasina Andrianina Rakotondrasoa | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets       |                                                                               |           |                                |
-|                      |       |       |                                 |       |                                                                        |                                                                               |           |                                |
-|                      |       |       |                                 |       |                                                                        |                                                                               |           |                                |
+| Date                 | Début | Fin   | Auteur                                 | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s)                                | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | -------------------------------------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM                             | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d`                                | OK                             |
+| 15/12/2026           | 15:00 | 15:50 | Hasina Andrianina Rakotondrasoa        | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets       | aucune, creation                                                              | Arborescence                             |                                |
+| 15/12/2026           | 15:50 | 16:10 | Amboara Fehizoro Ny Haingonambinintsoa | 1     | Table `categorie`, menu issu de la base                                | sql/schema.sql                                                                | creation des tables                      | ok                             |
+| 15/12/2026           | 15:50 | 16:10 | Amboara Fehizoro Ny Haingonambinintsoa | 2     | Table `produit`, liste des produits d'une catégorie                    | sql/shema.sql                                                                 | creation des tables                      | ok                             |
+| 15/12/2026           | 15:10 | 16:20 | Amboara Fehizoro Ny Haingonambinintsoa | 4     | Backoffice : ajout et liste                                            | app/models/produits.php                                                       | creation de function tous_les_produits() |                                |
 
 ---
 
@@ -177,15 +178,15 @@ git shortlog -sne --all
 ## 7. Auto-évaluation
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
-|---|---|---|
-| 0 | | |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
+| ----- | --------------------------- | -------------------------------- |
+| 0     | oui                         |                                  |
+| 1     | oui                         |                                  |
+| 2     | oui                         |                                  |
+| 3     |                             |                                  |
+| 4     |                             |                                  |
+| 5     |                             |                                  |
+| 6     |                             |                                  |
+| 7     |                             |                                  |
 
 ---
 
