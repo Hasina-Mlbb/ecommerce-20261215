@@ -34,8 +34,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par                 | Statut | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | --------------------------------- | ------ | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004752             | etu004842: guide sur quoi copier. |        |                       |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                                   |        |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004752             | etu004842: guide sur quoi copier. | fini   | Arborescence          |
+| 1     | Table `categorie`, menu issu de la base                           | EtU004842             |                                   | fini   | creation des tables   |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                                   |        |                       |
 | 3     | Fiche produit                                                     |                       |                                   |        |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                                   |        |                       |
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                 | Début | Fin   | Auteur                          | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ------------------------------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM                      | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+| 15/12/2026           | 15:00 | 15:50 | Hasina Andrianina Rakotondrasoa | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets       |                                                                               |           |                                |
+|                      |       |       |                                 |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |                                 |       |                                                                        |                                                                               |           |                                |
 
 ---
 
@@ -66,21 +66,37 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 16:03
+- **Auteur :** Ny Haingonambinintsoa Amboara Fehizoro
+- **Outil et modèle :** Claude 
+- **Étape concernée :** creation des valeurs dans la table 
+- **Objectif visé :** gagner du temps
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+tu m'envois des valeurs pour la table CREATE TABLE produit (
+
+id INTEGER PRIMARY KEY AUTOINCREMENT,
+
+nom TEXT NOT NULL,
+
+prix REAL NOT NULL,
+
+description TEXT,
+
+note INTEGER NOT NULL DEFAULT 3 CHECK (note BETWEEN 1 AND 5),
+
+photo TEXT,
+
+categorie_id INTEGER NOT NULL REFERENCES categorie(id)
+
+);
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> ... renvois des valeurs rechercher
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
